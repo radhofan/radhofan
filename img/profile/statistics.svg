@@ -1,34 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 322" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 372" role="img" aria-labelledby="title description">
 <title id="title">GitHub statistics</title>
-<desc id="description">Public, non-fork repository counts and language shares by bytes as reported by GitHub.</desc>
-<rect x="1" y="1" width="518" height="320" rx="16" fill="#0b1731" stroke="#35527c"/>
+<desc id="description">Public repository totals, contribution activity over the past year, and programming language shares by bytes.</desc>
+<rect x="1" y="1" width="598" height="370" rx="16" fill="#0b1731" stroke="#35527c"/>
 <g font-family="system-ui, sans-serif">
-<text x="24" y="37" fill="#e4f2ff" font-size="22" font-weight="700">GitHub statistics</text>
-<text x="24" y="79" fill="#99d2ff" font-size="25" font-weight="700">56</text>
-<text x="24" y="101" fill="#bdcee7" font-size="14">Public repositories</text>
-<text x="188" y="79" fill="#99d2ff" font-size="25" font-weight="700">2</text>
-<text x="188" y="101" fill="#bdcee7" font-size="14">Stars received</text>
-<text x="352" y="79" fill="#99d2ff" font-size="25" font-weight="700">9</text>
-<text x="352" y="101" fill="#bdcee7" font-size="14">Forks received</text>
-<path d="M24 122H496" stroke="#35527c"/>
-<text x="24" y="154" fill="#e4f2ff" font-size="18" font-weight="700">Programming languages</text>
-<text x="24" y="176" fill="#bdcee7" font-size="13">Share of bytes in public, non-fork repositories</text>
-<rect x="24.000" y="193" width="209.184" height="10" fill="#80c8ff"/>
-<circle cx="29" cy="234" r="5" fill="#80c8ff"/>
-<text x="40" y="239" fill="#e4f2ff" font-size="15">Python · 44.3%</text>
-<rect x="233.184" y="193" width="96.650" height="10" fill="#559cf0"/>
-<circle cx="277" cy="234" r="5" fill="#559cf0"/>
-<text x="288" y="239" fill="#e4f2ff" font-size="15">JavaScript · 20.5%</text>
-<rect x="329.834" y="193" width="68.421" height="10" fill="#9cafff"/>
-<circle cx="29" cy="259" r="5" fill="#9cafff"/>
-<text x="40" y="264" fill="#e4f2ff" font-size="15">Jupyter Notebook · 14.5%</text>
-<rect x="398.255" y="193" width="59.645" height="10" fill="#72e0db"/>
-<circle cx="277" cy="259" r="5" fill="#72e0db"/>
-<text x="288" y="264" fill="#e4f2ff" font-size="15">TypeScript · 12.6%</text>
-<rect x="457.900" y="193" width="15.263" height="10" fill="#c0bcfc"/>
-<circle cx="29" cy="284" r="5" fill="#c0bcfc"/>
-<text x="40" y="289" fill="#e4f2ff" font-size="15">HTML · 3.2%</text>
-<rect x="473.163" y="193" width="22.837" height="10" fill="#6796bb"/>
-<circle cx="277" cy="284" r="5" fill="#6796bb"/>
-<text x="288" y="289" fill="#e4f2ff" font-size="15">Other languages · 4.8%</text>
+<text x="28" y="39" fill="#e4f2ff" font-size="24" font-weight="700">GitHub statistics</text>
+<text x="28" y="76" fill="#99d2ff" font-size="27" font-weight="700">56</text>
+<text x="28" y="98" fill="#bdcee7" font-size="16">Public repositories</text>
+<text x="214" y="76" fill="#99d2ff" font-size="27" font-weight="700">2</text>
+<text x="214" y="98" fill="#bdcee7" font-size="16">Stars received</text>
+<text x="400" y="76" fill="#99d2ff" font-size="27" font-weight="700">9</text>
+<text x="400" y="98" fill="#bdcee7" font-size="16">Forks received</text>
+<text x="28" y="138" fill="#e4f2ff" font-size="20" font-weight="700">Activity over the past year</text>
+<text x="28" y="173" fill="#99d2ff" font-size="27" font-weight="700">334</text>
+<text x="28" y="195" fill="#bdcee7" font-size="16">Commits contributed</text>
+<text x="214" y="173" fill="#99d2ff" font-size="27" font-weight="700">10</text>
+<text x="214" y="195" fill="#bdcee7" font-size="16">Pull requests opened</text>
+<text x="400" y="173" fill="#99d2ff" font-size="27" font-weight="700">29</text>
+<text x="400" y="195" fill="#bdcee7" font-size="16">Repos with commits</text>
+<text x="28" y="235" fill="#e4f2ff" font-size="20" font-weight="700">Programming languages</text>
+<text x="28" y="257" fill="#bdcee7" font-size="15">Share of bytes in public, non-fork repositories</text>
+<rect x="28.000" y="271" width="241.094" height="11" fill="#80c8ff"/>
+<circle cx="33" cy="301" r="5" fill="#80c8ff"/>
+<text x="44" y="306" fill="#e4f2ff" font-size="17">Python · 44.3%</text>
+<rect x="269.094" y="271" width="111.393" height="11" fill="#559cf0"/>
+<circle cx="315" cy="301" r="5" fill="#559cf0"/>
+<text x="326" y="306" fill="#e4f2ff" font-size="17">JavaScript · 20.5%</text>
+<rect x="380.487" y="271" width="78.858" height="11" fill="#9cafff"/>
+<circle cx="33" cy="325" r="5" fill="#9cafff"/>
+<text x="44" y="330" fill="#e4f2ff" font-size="17">Jupyter Notebook · 14.5%</text>
+<rect x="459.345" y="271" width="68.743" height="11" fill="#72e0db"/>
+<circle cx="315" cy="325" r="5" fill="#72e0db"/>
+<text x="326" y="330" fill="#e4f2ff" font-size="17">TypeScript · 12.6%</text>
+<rect x="528.088" y="271" width="17.591" height="11" fill="#c0bcfc"/>
+<circle cx="33" cy="349" r="5" fill="#c0bcfc"/>
+<text x="44" y="354" fill="#e4f2ff" font-size="17">HTML · 3.2%</text>
+<rect x="545.679" y="271" width="26.321" height="11" fill="#6796bb"/>
+<circle cx="315" cy="349" r="5" fill="#6796bb"/>
+<text x="326" y="354" fill="#e4f2ff" font-size="17">Other languages · 4.8%</text>
 </g></svg>
