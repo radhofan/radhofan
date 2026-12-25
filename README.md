@@ -1,8 +1,10 @@
 <img src="./img/Furina%281%29.jpg" width="100%" alt="Furina wallpaper in deep blue">
 
-# Radhofan Azizi Ramdhani
+# Hello! I’m Radhofan Azizi Ramdhani
 
-I’m a full-stack software engineer working on web applications, developer tools, and applied AI. My research explores fairness in recommender systems, and I use formal verification to check the invariants behind software workflows.
+I’m a full-stack software engineer working on web applications, developer tools, and applied AI. In my spare time, I build and contribute to open-source projects.
+
+I research fairness in recommender systems and use formal verification to check that software workflows behave as intended. I’m open to research collaborations and new opportunities.
 
 [Personal website](https://radhofanazizi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/radhofan-azizi/)
 
