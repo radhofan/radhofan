@@ -1,10 +1,11 @@
 <img src="./img/Furina%281%29.jpg" width="100%" alt="Furina wallpaper in deep blue">
 
-# Hello! I’m Radhofan Azizi Ramdhani
+# Hello! I’m Radhofan (Radho)
 
-I’m a full-stack software engineer working on web applications, developer tools, and applied AI. In my spare time, I build and contribute to open-source projects.
-
-I research fairness in recommender systems and use formal verification to check that software workflows behave as intended. I’m open to research collaborations and new opportunities.
+- I’m a full-stack and AI software engineer working on web and mobile applications, developer tools, and AI models.
+- In my spare time, I contribute to open-source projects and build some fun projects that I like.
+- I am active in computer science research. My topics include formal verification, LLM agentic decisions, and fairness in recommender systems.
+- I’m open to new opportunities and research collaborations. Please feel free to contact me!
 
 [Personal website](https://radhofanazizi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/radhofan-azizi/)
 
