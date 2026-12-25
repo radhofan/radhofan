@@ -30,6 +30,6 @@ I’m a full-stack software engineer working on web applications, developer tool
 </p>
 
 <p align="center">
-  <img src="./img/profile/koi.gif" width="42%" alt="Animated blue pixel-art koi drawn from GitHub activity">
-  <img src="./img/profile/statistics.svg" width="54%" alt="GitHub repository statistics and programming language breakdown">
+  <img src="./img/profile/koi.gif" width="37.2%" alt="Animated blue pixel-art koi drawn from GitHub activity">
+  <img src="./img/profile/statistics.svg" width="60%" alt="GitHub repository statistics and programming language breakdown">
 </p>
