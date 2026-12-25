@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 322" role="img" aria-labelledby="title description">
+<title id="title">GitHub statistics</title>
+<desc id="description">Public, non-fork repository counts and language shares by bytes as reported by GitHub.</desc>
+<rect x="1" y="1" width="518" height="320" rx="16" fill="#0b1731" stroke="#35527c"/>
+<g font-family="system-ui, sans-serif">
+<text x="24" y="37" fill="#e4f2ff" font-size="22" font-weight="700">GitHub statistics</text>
+<text x="24" y="79" fill="#99d2ff" font-size="25" font-weight="700">56</text>
+<text x="24" y="101" fill="#bdcee7" font-size="14">Public repositories</text>
+<text x="188" y="79" fill="#99d2ff" font-size="25" font-weight="700">2</text>
+<text x="188" y="101" fill="#bdcee7" font-size="14">Stars received</text>
+<text x="352" y="79" fill="#99d2ff" font-size="25" font-weight="700">9</text>
+<text x="352" y="101" fill="#bdcee7" font-size="14">Forks received</text>
+<path d="M24 122H496" stroke="#35527c"/>
+<text x="24" y="154" fill="#e4f2ff" font-size="18" font-weight="700">Programming languages</text>
+<text x="24" y="176" fill="#bdcee7" font-size="13">Share of bytes in public, non-fork repositories</text>
+<rect x="24.000" y="193" width="209.184" height="10" fill="#80c8ff"/>
+<circle cx="29" cy="234" r="5" fill="#80c8ff"/>
+<text x="40" y="239" fill="#e4f2ff" font-size="15">Python · 44.3%</text>
+<rect x="233.184" y="193" width="96.650" height="10" fill="#559cf0"/>
+<circle cx="277" cy="234" r="5" fill="#559cf0"/>
+<text x="288" y="239" fill="#e4f2ff" font-size="15">JavaScript · 20.5%</text>
+<rect x="329.834" y="193" width="68.421" height="10" fill="#9cafff"/>
+<circle cx="29" cy="259" r="5" fill="#9cafff"/>
+<text x="40" y="264" fill="#e4f2ff" font-size="15">Jupyter Notebook · 14.5%</text>
+<rect x="398.255" y="193" width="59.645" height="10" fill="#72e0db"/>
+<circle cx="277" cy="259" r="5" fill="#72e0db"/>
+<text x="288" y="264" fill="#e4f2ff" font-size="15">TypeScript · 12.6%</text>
+<rect x="457.900" y="193" width="15.263" height="10" fill="#c0bcfc"/>
+<circle cx="29" cy="284" r="5" fill="#c0bcfc"/>
+<text x="40" y="289" fill="#e4f2ff" font-size="15">HTML · 3.2%</text>
+<rect x="473.163" y="193" width="22.837" height="10" fill="#6796bb"/>
+<circle cx="277" cy="284" r="5" fill="#6796bb"/>
+<text x="288" y="289" fill="#e4f2ff" font-size="15">Other languages · 4.8%</text>
+</g></svg>
