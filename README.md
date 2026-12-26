@@ -7,7 +7,7 @@
 - I am active in computer science research. My topics include formal verification, LLM agentic decisions, and fairness in recommender systems.
 - I’m open to new opportunities and research collaborations. Please feel free to contact me!
 
-[Personal website](https://radhofanazizi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/radhofan-azizi/)
+[Personal website](https://radhofan.github.io/) · [LinkedIn](https://www.linkedin.com/in/radhofan-azizi/)
 
 #### Featured projects
 
