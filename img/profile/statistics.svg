@@ -11,9 +11,9 @@
 <text x="400" y="76" fill="#99d2ff" font-size="27" font-weight="700">9</text>
 <text x="400" y="98" fill="#bdcee7" font-size="16">Forks received</text>
 <text x="28" y="138" fill="#e4f2ff" font-size="20" font-weight="700">Activity over the past year</text>
-<text x="28" y="173" fill="#99d2ff" font-size="27" font-weight="700">360</text>
+<text x="28" y="173" fill="#99d2ff" font-size="27" font-weight="700">346</text>
 <text x="28" y="195" fill="#bdcee7" font-size="16">Commits contributed</text>
-<text x="214" y="173" fill="#99d2ff" font-size="27" font-weight="700">12</text>
+<text x="214" y="173" fill="#99d2ff" font-size="27" font-weight="700">13</text>
 <text x="214" y="195" fill="#bdcee7" font-size="16">Pull requests opened</text>
 <text x="400" y="173" fill="#99d2ff" font-size="27" font-weight="700">30</text>
 <text x="400" y="195" fill="#bdcee7" font-size="16">Repos with commits</text>
